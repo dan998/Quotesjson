@@ -1,11 +1,32 @@
-# Quotesjson
+# Quotes JSON Data
 
-A repository containing a JSON data file for quotes.
+A small JSON data repository containing quote and poem entries grouped into categories.
 
-## Contents
+## Data structure
 
-- `qoutes.json` — quote data in JSON format.
+The checked-in qoutes.json file groups entries under category keys such as:
+
+- Love
+- Poem
+- Nature
+- Motivation
+
+Each entry contains a title, quote, and author field.
 
 ## Use
 
-Open the JSON file with a text editor or load it from an application that supports JSON. The filename is preserved as it appears in the repository.
+The file can be consumed by a web or application project that reads JSON. The filename is currently spelled qoutes.json; keep that exact spelling when referencing it unless the file is renamed.
+
+## Validation
+
+Validate the file before using it in an application:
+
+~~~bash
+python -m json.tool "qoutes.json"
+~~~
+
+The current checked-in data should be validated before integration; malformed JSON (for example, trailing commas) will prevent standard JSON parsers from loading it.
+
+## Scope
+
+This repository currently contains the data file rather than a complete application or a documented build system.
